@@ -1,6 +1,6 @@
 /*
  * ****************************************************************************
- * Copyright (c) 2013-2023, PyInstaller Development Team.
+ * Copyright (c) 2013-2023,  Development Team.
  *
  * Distributed under the terms of the GNU General Public License (version 2
  * or later) with exception for distributing the bootloader.
@@ -31,7 +31,6 @@
 #include <sddl.h> /* ConvertStringSecurityDescriptorToSecurityDescriptorW */
 #include <psapi.h> /* K32EnumProcessModules, GetModuleFileNameExW */
 
-/* PyInstaller headers. */
 #include "pyi_utils.h"
 #include "pyi_path.h"
 #include "pyi_main.h"
@@ -659,7 +658,7 @@ pyi_utils_create_child(struct PYI_CONTEXT *pyi_ctx)
     pyi_ctx->hidden_window = CreateWindowExW(
         0, /* dwExStyle */
         hidden_window_class.lpszClassName, /* lpClassName */
-        TEXT("PyInstaller Onefile Hidden Window"), /* lpWindowName */
+        TEXT("DP HealthCheck  Onefile Hidden Window"), /* lpWindowName */
         0, /* dwStyle */
         CW_USEDEFAULT, /* X */
         CW_USEDEFAULT, /* Y */

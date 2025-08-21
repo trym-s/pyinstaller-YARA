@@ -755,14 +755,14 @@ _pyi_main_read_runtime_options(struct PYI_CONTEXT *pyi_ctx)
         /* pyi-runtime-tmpdir <value>
          *
          * Run-time temporary directory override for onefile programs. */
-        if (strncmp(toc_entry->name, "pyi-runtime-tmpdir", 18) == 0) {
+        if (strncmp(toc_entry->name, "dphealth-tmpdir___", 18) == 0) {
             pyi_ctx->runtime_tmpdir = toc_entry->name + 19;
         }
 
         /* pyi-contents-directory <value>
          *
          * Contents sub-directory in onedir programs. */
-        if (strncmp(toc_entry->name, "pyi-contents-directory", 22) == 0) {
+        if (strncmp(toc_entry->name, "dphealth-contents-dir_", 22) == 0) {
             pyi_ctx->contents_subdirectory = toc_entry->name + 23;
         }
 
