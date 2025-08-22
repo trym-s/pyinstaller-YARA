@@ -1,0 +1,2 @@
+./dph_main.c:         * the XYZ_SUPPRESS_SPLASH environment variable to 1. */
+./dph_main.c:        env_var_value = dph_getenv("XYZ_SUPPRESS_SPLASH");

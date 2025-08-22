@@ -1,4 +1,5 @@
-('C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller\\DPHealthCheck\\build\\DPHealthCheck\\PYZ-00.pyz',
+('C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller - '
+ 'Copy\\pyinstaller\\DPHealthCheck\\build\\DPHealthCheck\\PYZ-00.pyz',
  [('PIL', 'C:\\Python313\\Lib\\site-packages\\PIL\\__init__.py', 'PYMODULE'),
   ('PIL.AvifImagePlugin',
    'C:\\Python313\\Lib\\site-packages\\PIL\\AvifImagePlugin.py',
@@ -338,16 +339,20 @@
   ('_pydatetime', 'C:\\Python313\\Lib\\_pydatetime.py', 'PYMODULE'),
   ('_pydecimal', 'C:\\Python313\\Lib\\_pydecimal.py', 'PYMODULE'),
   ('_pyi_rth_utils',
-   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller\\PyInstaller\\fake-modules\\_pyi_rth_utils\\__init__.py',
+   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller - '
+   'Copy\\pyinstaller\\PyInstaller\\fake-modules\\_pyi_rth_utils\\__init__.py',
    'PYMODULE'),
   ('_pyi_rth_utils._win32',
-   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller\\PyInstaller\\fake-modules\\_pyi_rth_utils\\_win32.py',
+   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller - '
+   'Copy\\pyinstaller\\PyInstaller\\fake-modules\\_pyi_rth_utils\\_win32.py',
    'PYMODULE'),
   ('_pyi_rth_utils.qt',
-   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller\\PyInstaller\\fake-modules\\_pyi_rth_utils\\qt.py',
+   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller - '
+   'Copy\\pyinstaller\\PyInstaller\\fake-modules\\_pyi_rth_utils\\qt.py',
    'PYMODULE'),
   ('_pyi_rth_utils.tempfile',
-   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller\\PyInstaller\\fake-modules\\_pyi_rth_utils\\tempfile.py',
+   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller - '
+   'Copy\\pyinstaller\\PyInstaller\\fake-modules\\_pyi_rth_utils\\tempfile.py',
    'PYMODULE'),
   ('_pyrepl', 'C:\\Python313\\Lib\\_pyrepl\\__init__.py', 'PYMODULE'),
   ('_pyrepl._minimal_curses',

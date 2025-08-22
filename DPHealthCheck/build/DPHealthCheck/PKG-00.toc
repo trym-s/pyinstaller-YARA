@@ -1,4 +1,5 @@
-('C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller\\DPHealthCheck\\build\\DPHealthCheck\\DPHealthCheck.pkg',
+('C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller - '
+ 'Copy\\pyinstaller\\DPHealthCheck\\build\\DPHealthCheck\\DPHealthCheck.pkg',
  {'BINARY': True,
   'DATA': True,
   'EXECUTABLE': True,
@@ -13,46 +14,59 @@
   ('pyi-disable-windowed-traceback', '', 'OPTION'),
   ('pyi-contents-directory _internal', '', 'OPTION'),
   ('PYZ-00.pyz',
-   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller\\DPHealthCheck\\build\\DPHealthCheck\\PYZ-00.pyz',
+   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller - '
+   'Copy\\pyinstaller\\DPHealthCheck\\build\\DPHealthCheck\\PYZ-00.pyz',
    'PYZ'),
   ('struct',
-   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller\\DPHealthCheck\\build\\DPHealthCheck\\localpycs\\struct.pyc',
+   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller - '
+   'Copy\\pyinstaller\\DPHealthCheck\\build\\DPHealthCheck\\localpycs\\struct.pyc',
    'PYMODULE'),
   ('pyimod01_archive',
-   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller\\DPHealthCheck\\build\\DPHealthCheck\\localpycs\\pyimod01_archive.pyc',
+   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller - '
+   'Copy\\pyinstaller\\DPHealthCheck\\build\\DPHealthCheck\\localpycs\\pyimod01_archive.pyc',
    'PYMODULE'),
   ('pyimod02_importers',
-   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller\\DPHealthCheck\\build\\DPHealthCheck\\localpycs\\pyimod02_importers.pyc',
+   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller - '
+   'Copy\\pyinstaller\\DPHealthCheck\\build\\DPHealthCheck\\localpycs\\pyimod02_importers.pyc',
    'PYMODULE'),
   ('pyimod03_ctypes',
-   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller\\DPHealthCheck\\build\\DPHealthCheck\\localpycs\\pyimod03_ctypes.pyc',
+   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller - '
+   'Copy\\pyinstaller\\DPHealthCheck\\build\\DPHealthCheck\\localpycs\\pyimod03_ctypes.pyc',
    'PYMODULE'),
   ('pyimod04_pywin32',
-   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller\\DPHealthCheck\\build\\DPHealthCheck\\localpycs\\pyimod04_pywin32.pyc',
+   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller - '
+   'Copy\\pyinstaller\\DPHealthCheck\\build\\DPHealthCheck\\localpycs\\pyimod04_pywin32.pyc',
    'PYMODULE'),
   ('pyiboot01_bootstrap',
-   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller - '
+   'Copy\\pyinstaller\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
    'PYSOURCE'),
   ('pyi_rth_inspect',
-   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller - '
+   'Copy\\pyinstaller\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
    'PYSOURCE'),
   ('pyi_rth_setuptools',
-   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller\\PyInstaller\\hooks\\rthooks\\pyi_rth_setuptools.py',
+   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller - '
+   'Copy\\pyinstaller\\PyInstaller\\hooks\\rthooks\\pyi_rth_setuptools.py',
    'PYSOURCE'),
   ('pyi_rth_pkgutil',
-   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
+   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller - '
+   'Copy\\pyinstaller\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
    'PYSOURCE'),
   ('pyi_rth_multiprocessing',
-   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller\\PyInstaller\\hooks\\rthooks\\pyi_rth_multiprocessing.py',
+   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller - '
+   'Copy\\pyinstaller\\PyInstaller\\hooks\\rthooks\\pyi_rth_multiprocessing.py',
    'PYSOURCE'),
   ('pyi_rth_pyqt5',
-   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller\\PyInstaller\\hooks\\rthooks\\pyi_rth_pyqt5.py',
+   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller - '
+   'Copy\\pyinstaller\\PyInstaller\\hooks\\rthooks\\pyi_rth_pyqt5.py',
    'PYSOURCE'),
   ('pyi_rth_cryptography_openssl',
    'C:\\Users\\ravel\\AppData\\Roaming\\Python\\Python313\\site-packages\\_pyinstaller_hooks_contrib\\rthooks\\pyi_rth_cryptography_openssl.py',
    'PYSOURCE'),
   ('pyi_rth_mplconfig',
-   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller\\PyInstaller\\hooks\\rthooks\\pyi_rth_mplconfig.py',
+   'C:\\Users\\ravel\\OneDrive\\Desktop\\pyinstaller - '
+   'Copy\\pyinstaller\\PyInstaller\\hooks\\rthooks\\pyi_rth_mplconfig.py',
    'PYSOURCE'),
   ('health-check-v12',
    'C:\\Users\\ravel\\OneDrive\\Desktop\\zip\\home\\vlhn\\dev\\new\\health-check-poc\\health-check-v12.py',
