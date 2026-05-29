@@ -1,53 +1,82 @@
-Building with a Custom PyInstaller Bootloader
+PyInstaller Bootloader False-Positive Reduction
+================================================
 
-This guide explains how to build your application using a modified PyInstaller setup. The main reason for this process is to create an executable that avoids being flagged by security scans like YARA-rules.
+This repository documents an experiment around reducing false-positive
+detections in legitimate Windows executables produced with PyInstaller.
 
-Step 1: Rebuild the Bootloader
+The work focuses on rebuilding and modifying PyInstaller bootloader C sources,
+understanding which static strings and packaging artifacts can trigger
+YARA-style rules, and documenting a reproducible build flow for internal tools
+that were incorrectly flagged by scanners such as VirusTotal.
 
-First, you need to compile the custom bootloader.
+Security Context
+----------------
 
-    Open a terminal and navigate to the bootloader directory inside the main pyinstaller folder.
-    Bash
+This project is not intended for malware evasion or bypassing security
+controls. It focuses on false-positive reduction for legitimate internal
+applications packaged with PyInstaller, where generic PyInstaller signatures
+can create noisy detections even when the application itself is benign.
 
-cd path/to/pyinstaller/bootloader
+What Was Changed
+----------------
 
-Run the following commands one by one. This cleans any old builds, configures the new one, and then creates it.
-Bash
+- Rebuilt the PyInstaller bootloader from source instead of relying only on the
+  prebuilt bootloader binaries.
+- Modified bootloader-level C source artifacts that contributed to generic
+  PyInstaller/YARA detections.
+- Documented a repeatable build process for producing application executables
+  from the rebuilt bootloader.
+- Captured packaging constraints around ``_internal`` runtime files and DLL
+  placement for Windows distribution.
 
-    python waf distclean
-    python waf configure
-    python waf all
+Rebuild the Bootloader
+----------------------
 
-Step 2: Build Your Executable (.exe)
+Navigate to the PyInstaller bootloader directory:
 
-With the new bootloader ready, you can now build your application.
+.. code-block:: bash
 
-    Navigate back to the root pyinstaller/ directory.
-    Bash
+   cd path/to/pyinstaller/bootloader
 
-cd path/to/pyinstaller/
+Clean, configure, and rebuild the bootloader:
 
-Run the PyInstaller command, pointing it to your application's .spec file.
-Bash
+.. code-block:: bash
 
-    # General command structure
-    python -m PyInstaller "path/to/your/app.spec"
+   python waf distclean
+   python waf configure
+   python waf all
 
-    # Example
-    python -m PyInstaller "C:\Users\ravel\OneDrive\Desktop\zip\home\vlhn\dev\new-health-check-poc\DPHealthCheck.spec"
+Build an Executable
+-------------------
 
-    Your new .exe file will be located in the dist/ folder, for example: pyinstaller/dist/YourAppName/YourApp.exe.
+After the bootloader is rebuilt, return to the PyInstaller root directory:
 
-Step 3: IMPORTANT - How to Fix DLL Errors on Run
+.. code-block:: bash
 
-After building, you might get an error about missing .dll files when you try to run the .exe. Here is the simple fix.
+   cd path/to/pyinstaller
 
-    Go to the output folder where your .exe is located (e.g., dist/YourAppName/).
+Build the target application from its spec file:
 
-    You will find a folder named _internal in that same directory.
+.. code-block:: bash
 
-    Copy all the files from inside the _internal folder.
+   python -m PyInstaller path/to/your/app.spec
 
-    Paste them into the main application folder (the same place where your .exe is).
+The generated executable will be written under ``dist/``.
 
-After doing this, your executable should run without any .dll errors.
+Runtime DLL Layout
+------------------
+
+If the executable fails at runtime because DLL files are missing, copy the
+runtime files from the generated ``_internal`` directory into the main
+application directory next to the executable.
+
+This keeps the packaged application layout compatible with the way the modified
+bootloader resolves runtime dependencies.
+
+Notes
+-----
+
+This repository is primarily a packaging and binary-build experiment. It is
+useful for understanding PyInstaller internals, Windows executable packaging,
+bootloader compilation, and the difference between real malicious behavior and
+generic static signatures that can cause false positives.
